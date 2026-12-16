@@ -13,6 +13,7 @@ title: ОС Linux
 * [Лекция: Скрипты Bash](lecture-scripts)
 * [Лекция: Система инициализации](lecture-systemd)
 * [Лекция: Модули ядра](lecture-modules)
+* [Лекция: Работа с сетью](lecture-network)
 
 ## Лабораторные занятия
 
