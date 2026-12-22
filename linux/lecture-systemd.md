@@ -1,6 +1,6 @@
 ---
 layout: default
-title: ОС Linux
+title: Systemd и управление службами в Linux
 ---
 # Systemd и управление службами в Linux
 
@@ -239,9 +239,10 @@ Unit-файл состоит из трёх основных секций:
 [Unit]
 # описание
 Description=Demo Background Service
+# вместо Wants= можно указать зависимости Requires= или BindsTo=
+Wants=network-online.target
 # порядок запуска: после того как будет готова сеть
-After=network.target
-# можно добавить зависимости (Wants=, Requires=, BindsTo=)
+After=network-online.target
 
 # секция параметров выполнения
 [Service]
