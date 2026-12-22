@@ -332,6 +332,8 @@ journalctl -u demo-service
 Наблюдение за журналом (логами) в реальном времени:
 ```
 journalctl -u demo-service -f
+# или
+journalctl -u demo-service --follow
 ```
 
 Остановка и отключение:
@@ -389,7 +391,7 @@ sudo systemctl disable demo-service
 | `journalctl -b`                   | Записи текущей загрузки           |
 | `journalctl -b -1`                | Записи предыдущей загрузки        |
 | `journalctl -u nginx`             | Записи определённой службы        |
-| `journalctl -f`                   | Наблюдение в реальном времени     |
+| `journalctl --follow`             | Наблюдение в реальном времени     |
 | `journalctl -n 50`                | Последние 50 записей              |
 | `journalctl -p err`               | Сообщения уровня error и выше     |
 | `journalctl --since today`        | Записи с начала текущего дня      |
