@@ -14,6 +14,7 @@ title: ОС Linux
 * [Лекция: Система инициализации](lecture-systemd)
 * [Лекция: Модули ядра](lecture-modules)
 * [Лекция: Работа с сетью](lecture-network)
+* [Лекция: Установка ПО](lecture-software-installation)
 
 ## Лабораторные занятия
 
